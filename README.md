@@ -4,8 +4,18 @@
 
 Android app that records and transcribes on the phone itself. Free, no ads, no account.
 
-**[Tải cho Android / Download](https://github.com/BuiKent/SmartRecorder-Releases/releases/latest/download/SmartRecorder.apk)** · [Trang giới thiệu / Website](https://buikent.github.io/smart-recorder/) · [Cách cài / How to install](https://buikent.github.io/cai-dat/)
+**[Tải cho Android / Download](https://github.com/BuiKent/SmartRecorder-Releases/releases/latest/download/SmartRecorder.apk)** · [Trang giới thiệu / Website](https://buikent.github.io/en/smart-recorder/) · [Cách cài / How to install](https://buikent.github.io/cai-dat/)
 
+- Share a voice message from WhatsApp, Telegram or Zalo and read it as text
+- Tap a line to listen to it again; fix a wrong word on the spot
+- Transcribe audio files you already have
+- Export plain text, SRT and WebVTT subtitles, meeting and lecture notes
+- Flashcards from a lecture
+- The speech model downloads once (148 or 190 MB); after that it works offline
+
+Tiếng Việt:
+
+- Chia sẻ tin nhắn thoại từ Zalo, Telegram, WhatsApp để đọc thành chữ
 - Nghe đến đâu, chữ sáng đến đó; sai chữ nào sửa ngay chữ đó
 - Chuyển cả tệp âm thanh có sẵn
 - Xuất văn bản, phụ đề SRT và WebVTT, biên bản họp, ghi chú bài học
