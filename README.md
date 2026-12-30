@@ -33,3 +33,5 @@ Kho này chỉ chứa bản phát hành. Báo lỗi, góp ý: mở một Issue. 
 <img src="vietqr.png" alt="VietQR" width="240">
 
 [Quyền riêng tư / Privacy](https://buikent.github.io/rieng-tu/)
+
+Open-source components: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
